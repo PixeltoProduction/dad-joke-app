@@ -1,0 +1,24 @@
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: pink;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  width: 1000px;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+
+button:focus {
+  border: 10px solid blue;
+}
+
+button[disabled] {
+  background-color: gray;
+}
